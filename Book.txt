@@ -1,0 +1,7 @@
+Book[1] ID          :- 123
+Book[1] Title       :- Wings of fire
+Book[1] Author      :- maitri
+Book[1] Publication :- dishit
+Book[1] Price       :- 250.00
+Book[1] Quantity    :- 3
+

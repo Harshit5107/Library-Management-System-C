@@ -1,0 +1,36 @@
+
+-----------------------------------------------------------------------
+
+Book Issue Date  :- (7)/(11)/(2025)
+Book Return Date :- (18)/(11)/(2025)
+Studen_Name      :- harshit
+Student_ID       :- 123
+Book_Return_ID   :- 123
+Fine Amount      :- 40
+
+-----------------------------------------------------------------------
+
+Book Issue Date  :- (7)/(11)/(2025)
+Book Return Date :- (18)/(11)/(2025)
+Studen_Name      :- kano
+Student_ID       :- 123
+Book_Return_ID   :- 123
+Fine Amount      :- 40
+
+-----------------------------------------------------------------------
+
+Book Issue Date  :- (7)/(1)/(2025)
+Book Return Date :- (8)/(1)/(2025)
+Studen_Name      :- kano
+Student_ID       :- 1
+Book_Return_ID   :- 123
+Fine Amount      :- 0
+
+-----------------------------------------------------------------------
+
+Book Issue Date  :- (7)/(1)/(2025)
+Book Return Date :- (8)/(11)/(2025)
+Studen_Name      :- kano
+Student_ID       :- 1
+Book_Return_ID   :- 123
+Fine Amount      :- 2940
